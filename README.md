@@ -77,13 +77,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: matlab-actions/setup-matlab@v2
-      - uses: matlab-actions/run-tests@v2
+      - uses: actions/checkout@v7
+      - uses: matlab-actions/setup-matlab@v3
+      - uses: matlab-actions/run-tests@v3
         with:
           source-folder: source
           code-coverage-cobertura: coverage.xml
-      - uses: codecov/codecov-action@v4
+      - uses: codecov/codecov-action@v7
         with:
           file: coverage.xml
 ```
