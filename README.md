@@ -90,7 +90,7 @@ jobs:
 
 ## Links
 - [Community Boards](https://community.codecov.io)
-- [Support](https://codecov.io/support)
+- [Support](https://codecovpro.zendesk.com/auth/v3/signin)
 - [Documentation](https://docs.codecov.io)
 - [Continuous Integration with MATLAB and Simulink](https://www.mathworks.com/solutions/continuous-integration.html)
 
